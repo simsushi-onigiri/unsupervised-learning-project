@@ -526,10 +526,4 @@ top_terms
 exemplars
 
 # =========================
-# 8) (Optional) one-line check of price if you keep it at all
-# =========================
-#if(!all(is.na(df$price))){
- # cor_price <- suppressWarnings(cor(df$price, df$syu_norm, method="spearman", use="pairwise"))
-  #cor_price  # If ~0, write exactly that and move on.
-#}
 
